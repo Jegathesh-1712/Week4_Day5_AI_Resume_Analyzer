@@ -1,0 +1,85 @@
+[
+  {
+    "resume_id": "resume_01",
+    "expected_skills": [
+      "Python",
+      "Django",
+      "SQL",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST APIs"
+    ]
+  },
+  {
+    "resume_id": "resume_02",
+    "expected_skills": [
+      "Python",
+      "Excel",
+      "SQL",
+      "Power BI",
+      "Tableau"
+    ]
+  },
+  {
+    "resume_id": "resume_03",
+    "expected_skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Deep Learning"
+    ]
+  },
+  {
+    "resume_id": "resume_04",
+    "expected_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Bootstrap"
+    ]
+  },
+  {
+    "resume_id": "resume_05",
+    "expected_skills": [
+      "Java",
+      "Python",
+      "SQL",
+      "Spring Boot",
+      "REST APIs"
+    ]
+  },
+  {
+    "resume_id": "resume_06",
+    "expected_skills": [
+      "Figma",
+      "Adobe XD",
+      "Photoshop",
+      "Wireframing",
+      "Prototyping"
+    ]
+  },
+  {
+    "resume_id": "resume_07",
+    "expected_skills": [
+      "AWS",
+      "Azure",
+      "Docker",
+      "Linux",
+      "Kubernetes"
+    ]
+  },
+  {
+    "resume_id": "resume_08",
+    "expected_skills": [
+      "Selenium",
+      "Python",
+      "PyTest",
+      "API Testing",
+      "SQL",
+      "Git"
+    ]
+  }
+]

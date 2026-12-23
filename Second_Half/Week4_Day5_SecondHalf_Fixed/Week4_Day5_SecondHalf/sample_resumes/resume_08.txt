@@ -1,0 +1,16 @@
+SNEHA IYER
+QA Automation Engineer
+
+PROFESSIONAL SUMMARY
+QA engineer with 3 years of experience testing web applications.
+
+SKILLS
+Selenium, Python, PyTest, API Testing, SQL, Git
+
+EXPERIENCE
+Created automated regression tests using Selenium and PyTest.
+Validated REST APIs and queried SQL databases.
+Used Git for version control.
+
+EDUCATION
+Bachelor of Engineering in Information Technology.

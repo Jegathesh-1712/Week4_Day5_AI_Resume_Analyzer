@@ -1,0 +1,19 @@
+KARTHIK S
+Backend Developer
+
+PROFESSIONAL SUMMARY
+Backend developer with 5 years
+of software development experience.
+
+SKILLS
+Java, Python, SQL, Spring Boot, APIs.
+
+EXPERIENCE
+Designed backend applications.
+Developed REST API services.
+
+EDUCATION
+Bachelor of Engineering.
+
+STRENGTHS
+Leadership and problem solving.

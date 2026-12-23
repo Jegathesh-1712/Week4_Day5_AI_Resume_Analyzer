@@ -1,0 +1,19 @@
+VIKRAM P
+Cloud Engineer
+
+PROFESSIONAL SUMMARY
+Cloud engineer with 4 years
+of IT experience.
+
+SKILLS
+AWS, Azure, Docker, Linux, Kubernetes.
+
+EXPERIENCE
+Managed cloud infrastructure.
+Worked on cloud deployment projects.
+
+EDUCATION
+Bachelor of Computer Science.
+
+STRENGTHS
+Teamwork and troubleshooting.

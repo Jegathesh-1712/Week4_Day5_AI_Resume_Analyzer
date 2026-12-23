@@ -1,0 +1,21 @@
+ARUN KUMAR
+Software Developer
+
+Email: arun@example.com
+
+PROFESSIONAL SUMMARY
+Software developer with 3 years of experience
+in Python programming and web development.
+
+SKILLS
+Python, Django, SQL, HTML, CSS, Git
+
+EXPERIENCE
+Worked as a Python developer for 3 years.
+Developed web applications and REST APIs.
+
+EDUCATION
+Bachelor of Engineering in Computer Science.
+
+STRENGTHS
+Problem solving and teamwork.
